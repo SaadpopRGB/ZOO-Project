@@ -246,6 +246,82 @@
     outline-offset: 3px;
 }
 
+.animal-parallax {
+    margin: 3rem 0;
+}
+
+.animal-parallax-heading {
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.animal-parallax-heading h2 {
+    margin: 0;
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+}
+
+.animal-parallax-heading p {
+    margin: 0.65rem auto 0;
+}
+
+.animal-parallax-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: clamp(0.75rem, 2vw, 1.25rem);
+}
+
+.animal-parallax-card {
+    position: relative;
+    min-width: 0;
+    aspect-ratio: 4 / 3;
+    margin: 0;
+    overflow: hidden;
+    border-radius: var(--radius-card);
+    background-color: var(--color-forest-900);
+    isolation: isolate;
+}
+
+.has-animal-reveal .animal-parallax-card {
+    opacity: 0;
+    transform: translateY(1.5rem);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+    transition-delay: calc(var(--reveal-order, 0) * 90ms);
+}
+
+.has-animal-reveal .animal-parallax-card.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.animal-parallax-card::after {
+    position: absolute;
+    z-index: -1;
+    background: linear-gradient(transparent 45%, rgb(0 0 0 / 72%));
+    content: "";
+    inset: 0;
+}
+
+.animal-parallax-card img {
+    position: absolute;
+    z-index: -2;
+    width: 100%;
+    height: calc(100% + 4rem);
+    object-fit: cover;
+    transform: translate3d(0, var(--parallax-offset, 0), 0);
+    top: -2rem;
+    left: 0;
+}
+
+.animal-parallax-card figcaption {
+    position: absolute;
+    right: 1rem;
+    bottom: 1rem;
+    left: 1rem;
+    color: var(--color-white);
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
 @media (max-width: 600px) {
     .booking-promo {
         width: min(calc(100% - 2rem), 30rem);
@@ -430,5 +506,15 @@
     .card,
     .event-promo-card img {
         transition: none;
+    }
+
+    .has-animal-reveal .animal-parallax-card {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .animal-parallax-card img {
+        transform: none;
     }
 }

@@ -44,6 +44,10 @@
 
     <main class="page-container events-page">
         <section class="events-carousel" aria-labelledby="events-carousel-title">
+            <div class="events-video-container" aria-label="Zoo video">
+                <p>Video embed goes here</p>
+            </div>
+
             <div class="events-section-heading">
                 <div>
                     <p class="events-eyebrow">Make a day of it</p>

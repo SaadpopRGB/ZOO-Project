@@ -126,6 +126,31 @@
                 </div>
             </div>
         </section> 
+
+        <section class="animal-parallax" data-animal-parallax aria-labelledby="animal-parallax-title">
+            <div class="animal-parallax-heading">
+                <h2 id="animal-parallax-title">Wildlife in motion</h2>
+                <p>Meet some of the remarkable animals that call WildWorld Zoo home.</p>
+            </div>
+            <div class="animal-parallax-grid">
+                <figure class="animal-parallax-card">
+                    <img src="Images/Animals/Snow_Leopard_Instagram.png" alt="Snow leopard resting" data-parallax-speed="-0.12">
+                    <figcaption>Snow leopard</figcaption>
+                </figure>
+                <figure class="animal-parallax-card">
+                    <img src="Images/Animals/Elephant.jpg" alt="Elephant at WildWorld Zoo" data-parallax-speed="0.1">
+                    <figcaption>Elephant</figcaption>
+                </figure>
+                <figure class="animal-parallax-card">
+                    <img src="Images/Animals/Cheetah.png" alt="Cheetah at WildWorld Zoo" data-parallax-speed="-0.08">
+                    <figcaption>Cheetah</figcaption>
+                </figure>
+                <figure class="animal-parallax-card">
+                    <img src="Images/Animals/GIraffe.jpg" alt="Giraffe at WildWorld Zoo" data-parallax-speed="0.14">
+                    <figcaption>Giraffe</figcaption>
+                </figure>
+            </div>
+        </section>
         
         <section class="event-promo" data-carousel aria-labelledby="event-promo-title">
             <div class="event-promo-heading">
