@@ -1,0 +1,183 @@
+#accessibility-button {
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    z-index: 11;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.35rem;
+    border: 2px solid transparent;
+    border-radius: 50%;
+    background: var(--color-leaf-700);
+    cursor: pointer;
+}
+
+.high-contrast #accessibility-button {
+    background-color: #ffe56b;
+}
+
+#accessibility-button img {
+    display: block;
+    width: 2rem;
+    height: 2rem;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+#accessibility-button:hover {
+    background-color: var(--color-forest-800);
+}
+
+#accessibility-button:focus-visible,
+.accessibility-panel button:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 3px;
+}
+
+.accessibility-panel {
+    position: fixed;
+    z-index: 10;
+    bottom: 0;
+    left: 0;
+    box-sizing: border-box;
+    width: 100%;
+    max-height: min(70vh, 32rem);
+    padding: 1rem 1rem 5rem;
+    overflow-y: auto;
+    border-top: 2px solid var(--color-forest-900);
+    background-color: var(--color-white);
+    color: var(--color-ink);
+    box-shadow: 0 -4px 14px rgb(0 0 0 / 20%);
+}
+
+.accessibility-panel[hidden] {
+    display: none;
+}
+
+.accessibility-panel-header {
+    display: flex;
+    min-width: 0;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.accessibility-panel-header h2 {
+    min-width: 0;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.accessibility-panel > p,
+.accessibility-panel-header,
+.accessibility-controls {
+    width: min(100%, 50rem);
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.accessibility-controls {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.accessibility-controls button {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0.7rem 1rem;
+    border: 0;
+    border-radius: 8px;
+    background-color: var(--color-leaf-700);
+    color: var(--color-white);
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.accessibility-controls button:hover {
+    background-color: var(--color-forest-800);
+}
+
+.close-accessibility {
+    padding: 0.15rem 0.5rem;
+    border: 0;
+    border-radius: 6px;
+    background-color: var(--color-leaf-700);
+    color: var(--color-white);
+    font: inherit;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.high-contrast {
+    background-color: #000;
+    color: #fff;
+}
+
+.high-contrast .site-header,
+.high-contrast footer {
+    background-color: #000;
+    color: #fff;
+}
+
+.high-contrast .card,
+.high-contrast main {
+    background-color: #000;
+    color: #fff;
+    border-color: #fff;
+}
+
+.high-contrast .auth-card,
+.high-contrast .privacy-content,
+.high-contrast .event-detail,
+.high-contrast .mission-note,
+.high-contrast .animal-fact,
+.high-contrast .privacy-notice {
+    background-color: #000;
+    color: #fff;
+    border-color: #fff;
+}
+
+.high-contrast p {
+    color: #fff;
+}
+
+.high-contrast h1,
+.high-contrast h2,
+.high-contrast .highlight {
+    color: #ffe56b;
+}
+
+.high-contrast a,
+.high-contrast nav a {
+    color: #ffe56b;
+}
+
+.high-contrast nav a {
+    background-color: #000;
+    border: 1px solid #ffe56b;
+}
+
+.high-contrast .accessibility-panel {
+    background-color: #000;
+    color: #fff;
+    border-color: #fff;
+}
+
+.high-contrast .accessibility-controls button,
+.high-contrast .close-accessibility {
+    background-color: #ffe56b;
+    color: #000;
+}
+
+html.large-text {
+    font-size: 125%;
+}
+
+html.small-text {
+    font-size: 80%;
+}

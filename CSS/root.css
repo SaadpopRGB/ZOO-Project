@@ -1,0 +1,98 @@
+:root {
+    color-scheme: light;
+    --color-forest-950: #102c22;
+    --color-forest-900: #173c2e;
+    --color-forest-800: #24543f;
+    --color-leaf-700: #34764d;
+    --color-leaf-600: #43885b;
+    --color-leaf-100: #e6efe6;
+    --color-sage-100: #f1f5ed;
+    --color-sand-100: #f5efe3;
+    --color-sand-300: #e4d7bd;
+    --color-ink: #203229;
+    --color-muted: #52635a;
+    --color-white: #fff;
+    --color-focus: #f2b84b;
+    --color-border: #d7e1d7;
+    --primary-color: var(--color-forest-900);
+    --secondary-color: var(--color-leaf-600);
+    --accent-color: var(--color-focus);
+    --text-color: var(--color-white);
+    --background-color: var(--color-sage-100);
+    --spacing: 1.25rem;
+    --content-width: 74rem;
+    --page-gutter: clamp(1rem, 4vw, 2.5rem);
+    --radius-card: 1rem;
+    --shadow-card: 0 0.75rem 2rem rgb(16 44 34 / 9%);
+
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--color-ink);
+    background: var(--color-sage-100);
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    margin: 0;
+    background: var(--color-sage-100);
+    color: var(--color-ink);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--color-forest-900);
+    line-height: 1.2;
+}
+
+p {
+    color: var(--color-muted);
+}
+
+a {
+    color: var(--color-leaf-700);
+    text-underline-offset: 0.18em;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button {
+    min-height: 2.75rem;
+    padding: 0.65rem 0.95rem;
+    border: 1px solid transparent;
+    border-radius: 0.65rem;
+    background: var(--color-leaf-700);
+    color: var(--color-white);
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+button:hover {
+    background: var(--color-forest-800);
+}
+
+:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 3px;
+}
+
+.page-container {
+    width: min(calc(100% - 2 * var(--page-gutter)), var(--content-width));
+    margin: clamp(1.5rem, 4vw, 3rem) auto;
+}

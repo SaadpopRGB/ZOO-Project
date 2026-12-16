@@ -1,0 +1,434 @@
+.home-page {
+    min-width: 0;
+}
+
+.index-header {
+    margin: 0 0 1.5rem;
+    text-align: center;
+}
+
+.index-header h2 {
+    margin: 0;
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+}
+
+.index-header p {
+    max-width: 42rem;
+    margin: 0.65rem auto 0;
+}
+
+.highlight {
+    color: var(--color-forest-800);
+    font-weight: 700;
+    text-align: center;
+}
+
+.card {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    padding: 1rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    background: var(--color-white);
+    box-shadow: 0 0.4rem 1.2rem rgb(16 44 34 / 6%);
+    transform: scale(1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-grid,
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.animal-marquee {
+    display: block;
+    min-width: 0;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+.animal-marquee-viewport {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.animal-marquee .card {
+    flex: 0 0 clamp(15rem, 27vw, 24rem);
+}
+
+.animal-marquee .card a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.animal-marquee .card:hover,
+.animal-marquee .card:focus-within {
+    transform: none;
+}
+
+.card {
+    flex: 0 1 calc((100% - 1rem) / 2);
+}
+
+@media (min-width: 720px) {
+    .card {
+        flex-basis: calc((100% - 3rem) / 4);
+    }
+}
+
+@media (min-width: 1100px) {
+    .card {
+        flex-basis: calc((100% - 5rem) / 3);
+    }
+}
+
+@media (min-width: 1500px) {
+    .card {
+        flex-basis: calc((100% - 7rem) / 3);
+    }
+}
+
+@media (max-width: 360px) {
+    .card {
+        flex-basis: 100%;
+    }
+}
+
+@media (max-width: 700px) {
+    .animal-marquee .card {
+        flex-basis: min(78vw, 24rem);
+    }
+}
+
+.card:hover,
+.card:focus-within {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-card);
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    border-radius: 0.7rem;
+    object-fit: cover;
+}
+
+.card a {
+    text-decoration: none;
+}
+
+.card h2 {
+    margin: 0.85rem 0 0.4rem;
+    color: var(--color-forest-900);
+    font-size: 1.25rem;
+}
+
+.card p {
+    margin: 0.4rem 0 0.75rem;
+    line-height: 1.55;
+}
+
+.card > a:last-child {
+    color: var(--color-leaf-700);
+    font-weight: 700;
+    text-underline-offset: 0.18em;
+}
+
+.animal-list-page .card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    align-items: stretch;
+    gap: clamp(1rem, 2.5vw, 1.5rem);
+}
+
+.animal-list-page .card {
+    display: flex;
+    flex-direction: column;
+}
+
+.animal-list-page .card > a:last-child {
+    margin-top: auto;
+}
+
+.mission-note {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    margin-top: 2rem;
+    padding: clamp(1.25rem, 3vw, 2rem);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    background: var(--color-leaf-100);
+}
+
+.mission-note h2,
+.mission-note p {
+    margin-top: 0;
+}
+
+.mission-note .highlight {
+    flex: 0 0 auto;
+    margin: 0;
+}
+
+.booking-promo {
+    box-sizing: border-box;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: min(calc(100% - 2 * var(--page-gutter)), var(--content-width));
+    aspect-ratio: 16 / 9;
+    min-height: 18rem;
+    max-height: 38rem;
+    margin: 2rem auto;
+    overflow: hidden;
+    border-radius: 1rem;
+    background-color: var(--color-forest-900);
+    isolation: isolate;
+}
+
+.booking-promo::after {
+    position: absolute;
+    z-index: -1;
+    background: linear-gradient(90deg, rgb(0 0 0 / 68%), rgb(0 0 0 / 12%));
+    content: "";
+    inset: 0;
+}
+
+.booking-promo > img {
+    position: absolute;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    inset: 0;
+}
+
+.booking-promo-content {
+    box-sizing: border-box;
+    min-width: 0;
+    width: min(calc(100% - 2 * var(--page-gutter)), 50rem);
+    padding: clamp(1rem, 5vw, 3rem);
+    color: #fff;
+    text-align: center;
+}
+
+.booking-promo-content h2,
+.booking-promo-content p {
+    color: inherit;
+}
+
+.booking-button {
+    display: inline-block;
+    padding: 0.75rem 1.25rem;
+    border-radius: 0.5rem;
+    background-color: var(--color-leaf-700);
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.booking-button:hover {
+    background-color: var(--color-forest-800);
+}
+
+.booking-button:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+    .booking-promo {
+        width: min(calc(100% - 2rem), 30rem);
+        aspect-ratio: 4 / 3;
+        min-height: 20rem;
+    }
+
+    .booking-promo::after {
+        background: rgb(0 0 0 / 48%);
+    }
+}
+
+.event-promo {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    margin: 2rem auto;
+    padding: clamp(1.5rem, 4vw, 3rem) 0;
+    overflow: hidden;
+    border-radius: 1.25rem;
+    background-color: var(--color-forest-900);
+    color: #fff;
+}
+
+.event-promo-heading {
+    box-sizing: border-box;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 1rem;
+    width: min(calc(100% - 2 * var(--page-gutter)), 70rem);
+    margin: 0 auto 2rem;
+    text-align: center;
+}
+
+.event-promo-heading > div:first-child {
+    flex: 1;
+    min-width: 0;
+}
+
+.event-promo-heading h2 {
+    margin: 0;
+    color: #fff;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+.event-promo-heading p {
+    margin: 0.75rem 0 0;
+    color: #fff;
+}
+
+.event-promo-controls {
+    display: flex;
+    max-width: 100%;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.event-promo-card a:focus-visible,
+.event-promo-cta:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 3px;
+}
+
+.event-promo-viewport {
+    overflow: hidden;
+}
+
+.event-promo-card {
+    flex: 0 0 clamp(15rem, 25vw, 19rem);
+    height: 23rem;
+    overflow: hidden;
+    border-radius: 1rem;
+    background-color: var(--color-forest-950);
+}
+
+.event-promo-card a {
+    position: relative;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    align-items: end;
+    overflow: hidden;
+    color: #fff;
+    text-decoration: none;
+}
+
+.event-promo-card a::after {
+    position: absolute;
+    background: linear-gradient(transparent 25%, rgb(0 0 0 / 82%));
+    content: "";
+    inset: 0;
+}
+
+.event-promo-card img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.25s ease;
+    inset: 0;
+}
+
+.event-promo-card a:hover img {
+    transform: scale(1.05);
+}
+
+.event-promo-card-copy {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    gap: 0.5rem;
+    padding: 1.25rem;
+}
+
+.event-promo-card-copy strong {
+    font-size: 1.25rem;
+}
+
+.event-promo-card-copy span {
+    line-height: 1.4;
+}
+
+.event-promo-cta {
+    display: table;
+    margin: 2rem auto 0;
+    padding: 0.85rem 1.5rem;
+    border-radius: 999px;
+    background-color: #d7edb5;
+    color: var(--color-forest-950);
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+}
+
+.event-promo-cta:hover {
+    background-color: var(--color-white);
+}
+
+@media (max-width: 700px) {
+    .event-promo-heading {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .event-promo-controls {
+        justify-content: center;
+    }
+
+    .event-promo-card {
+        flex-basis: min(78vw, 19rem);
+        height: 20rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .mission-note {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .mission-note .highlight {
+        text-align: left;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1023px) {
+    .animal-marquee .card {
+        flex-basis: clamp(15rem, 42vw, 24rem);
+    }
+}
+
+@media (max-width: 600px) {
+    .animal-marquee .card {
+        flex-basis: min(88vw, 24rem);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .card,
+    .event-promo-card img {
+        transition: none;
+    }
+}

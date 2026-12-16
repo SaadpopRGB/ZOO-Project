@@ -1,0 +1,112 @@
+.carousel-viewport {
+    overflow: hidden;
+    touch-action: pan-y;
+    cursor: grab;
+}
+
+.carousel-viewport:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 3px;
+}
+
+.is-dragging .carousel-viewport {
+    cursor: grabbing;
+}
+
+.is-dragging,
+.is-dragging * {
+    user-select: none;
+}
+
+.carousel-track {
+    display: flex;
+    width: max-content;
+    transform: translate3d(var(--carousel-offset, 0px), 0, 0);
+    will-change: transform;
+}
+
+.carousel-group {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: stretch;
+    gap: 1rem;
+    padding-right: 1rem;
+}
+
+.animal-marquee-controls,
+.event-promo-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.animal-marquee-controls {
+    justify-content: flex-end;
+    margin-bottom: 0.75rem;
+}
+
+.animal-marquee-controls button,
+.event-promo-controls button {
+    min-height: 2.75rem;
+    border: 1px solid var(--color-forest-900);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--color-forest-900);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.animal-marquee-controls button {
+    padding: 0.5rem 0.9rem;
+}
+
+.animal-marquee-controls .carousel-arrow,
+.event-promo-controls .carousel-arrow {
+    min-width: 2.75rem;
+    padding: 0.5rem;
+}
+
+.animal-marquee-controls button:hover,
+.animal-marquee-controls button[aria-pressed="true"] {
+    background: var(--color-forest-900);
+    color: #fff;
+}
+
+.event-promo-controls button {
+    min-width: 2.75rem;
+    padding: 0.5rem;
+    border-color: #fff;
+    color: #fff;
+}
+
+.event-promo-controls button[data-carousel-pause] {
+    padding-right: 0.9rem;
+    padding-left: 0.9rem;
+}
+
+.event-promo-controls button:hover,
+.event-promo-controls button[aria-pressed="true"] {
+    background: #fff;
+    color: var(--color-forest-900);
+}
+
+.animal-marquee-controls button:focus-visible,
+.event-promo-controls button:focus-visible,
+.animal-marquee .card a:focus-visible,
+.event-promo-card a:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+    .event-promo-controls {
+        justify-content: center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .carousel-track {
+        will-change: auto;
+    }
+}
